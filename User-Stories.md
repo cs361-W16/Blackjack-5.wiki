@@ -7,12 +7,11 @@ Conversation: To have a working game of Blackjack there must be hit, stay, and s
 Confirmation: This will be tested by clicking on the 3 buttons during the games and checking if the output is expected.
 
 Story #2
+Card: As a player, I want to have the correct buttons available to play Blackjack.
 
-Card: As a player, I want to be able to have the correct buttons available to play Blackjack.
+Conversation: The only visible buttons will be the ones that the player can do. Hit and Stay will be visible until the player busts. Split will be visible when the player has 2 of the same cards, and Restart Game will the only visible button when the player loses the game.
 
-Conversation: The only visible buttons will be the ones that the player can do. Hit and Stay will be visible until 
-
-Confirmation: 
+Confirmation: This will be tested by playing different scenarios to the game and ensuring that the only buttons visible are the moves the player can play.
 
 Story #3
 Card: As a player I want to be able to see my money at all times.
