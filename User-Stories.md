@@ -2,9 +2,9 @@ Story #1
 
 Card: As a player, I want be able to hit, stay, and split in order to play Blackjack.
 
-Conversation: 
+Conversation: To have a working game of Blackjack there must be hit, stay, and split function. The hit function should allow the player to be dealt a new card as long as they are under 21, the stay function allows the player to end their turn, and the split function allows the player to split their deck into 2 decks if they have 2 of the same cards.
 
-Confirmation: 
+Confirmation: This will be tested by running through the games 
 
 Story #2
 
@@ -32,13 +32,13 @@ Confirmation:
 Story #5
 Card: As a player I want to know when I go over 21.
 
-Conversation: If the player gets over 21 points, it automatically goes to the dealer's turn.
+Conversation: If the player gets over 21 points you automatically lose the round.
 
 Confirmation: 
 
 Story #6
 
-Card: As a user, I want to be able to play with real-life cards.
+Card: As a player, I want to be able to play with real-life cards.
 
 Conversation: The webpage should have real-life pictures of cards during the game.
 
