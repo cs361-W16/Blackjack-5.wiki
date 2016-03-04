@@ -4,13 +4,13 @@ Card: As a player, I want be able to hit, stay, and split in order to play Black
 
 Conversation: To have a working game of Blackjack there must be hit, stay, and split function. The hit function should allow the player to be dealt a new card as long as they are under 21, the stay function allows the player to end their turn, and the split function allows the player to split their deck into 2 decks if they have 2 of the same cards.
 
-Confirmation: This will be tested by running through the games 
+Confirmation: This will be tested by clicking on the 3 buttons during the games and checking if the output is expected.
 
 Story #2
 
 Card: As a player, I want to be able to have the correct buttons available to play Blackjack.
 
-Conversation:  aaa
+Conversation: The only visible buttons will be the ones that the player can do. Hit and Stay will be visible until 
 
 Confirmation: 
 
@@ -23,7 +23,7 @@ Conversation:
 Confirmation: 
 
 Story #4
-Card: As a player I want to be able to check my account.
+Card: As a player I want to be able to see my money at all times.
 
 Conversation: 
 
