@@ -10,7 +10,7 @@ Story #2
 
 Card: As a player, I want to be able to have the correct buttons available to play Blackjack.
 
-Conversation:  
+Conversation:  aaa
 
 Confirmation: 
 
