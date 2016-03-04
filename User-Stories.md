@@ -15,35 +15,28 @@ Conversation: The only visible buttons will be the ones that the player can do. 
 Confirmation: 
 
 Story #3
-
-Card: As a player, I want there to be a webpage for my game to be played on.
-
-Conversation: 
-
-Confirmation: 
-
-Story #4
 Card: As a player I want to be able to see my money at all times.
 
 Conversation: 
 
 Confirmation: 
 
-Story #5
+Story #4
 Card: As a player I want to know when I go over 21.
 
 Conversation: If the player gets over 21 points you automatically lose the round.
 
 Confirmation: 
 
-Story #6
+Story #5
 
 Card: As a player, I want to be able to play with real-life cards.
 
 Conversation: The webpage should have real-life pictures of cards during the game.
 
 Confirmation: 
-Story #7
+
+Story #6
 
 Card: As a player I want there to be a working dealer.
 
