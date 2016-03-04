@@ -50,10 +50,3 @@ Card: As a player I want there to be a working dealer.
 Conversation: If the dealer's hand is under 17 the dealer will hit, if the hand is over 17 the dealer will hold, if the dealer's hand is over 21 the player wins, if it is the same as the player then the game starts over.
 
 Confirmation: 
-Story #8
-
-Card: As a player I want to be able to start a game.
-
-Conversation: 2 cards get dealt to the player and the dealer. One of the dealer's card's is face down.
-
-Confirmation: 
