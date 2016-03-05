@@ -25,7 +25,7 @@ Card: As a player I want to know when I go over 21.
 
 Conversation: If the player gets over 21 points you automatically lose the round.
 
-Confirmation: 
+Confirmation: This will be tested when the webpage shows that the player lose the round if the player gets over 21.
 
 Story #5
 
