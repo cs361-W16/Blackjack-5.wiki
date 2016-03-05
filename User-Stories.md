@@ -16,9 +16,9 @@ Confirmation: This will be tested by playing different scenarios to the game and
 Story #3
 Card: As a player I want to be able to see my money at all times.
 
-Conversation: 
+Conversation: The account amount and the amount being bid on at each turn will change in real time. 
 
-Confirmation: 
+Confirmation: The account will start at $100 and every time the player bids money, or doubles his bid it will subtract from the account.
 
 Story #4
 Card: As a player I want to know when I go over 21.
